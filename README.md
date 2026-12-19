@@ -50,3 +50,7 @@ The only part that goes online is the weather, and only after you type a city. I
 ## Building from source
 
 Needs Rust. On Windows: `cargo build --release`. From Linux: `rustup target add x86_64-pc-windows-gnu`, install mingw-w64, then `cargo build --release --target x86_64-pc-windows-gnu --bin glass-widgets`. `cargo run --bin preview -- out` draws the preview pictures on any OS.
+
+## Download
+
+[**GlassWidgets.exe**](downloads/GlassWidgets.exe) (1.7M). Download it on Windows and run it. If SmartScreen warns you, choose More info, then Run anyway.
